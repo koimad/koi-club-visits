@@ -1,0 +1,20 @@
+<header>
+    <div class="container bar">
+        <a class="brand" href="/">
+            <img src="@Assets["images/koi-192.png"]" alt="" width="60" height="60" />
+            Koi Club Visits
+        </a>
+        @if (Context?.User.Identity?.IsAuthenticated != true)
+        {
+            <nav aria-label="Main">
+                <a href="/login">Login</a>
+                <a class="button" href="/register">Register Club</a>
+            </nav>
+        }
+    </div>
+</header>
+
+@code {
+    [CascadingParameter]
+    private HttpContext? Context { get; set; }
+}

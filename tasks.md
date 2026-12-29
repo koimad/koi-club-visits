@@ -12,24 +12,24 @@
 ## Tasks to Complete
 
 ### 1. Global Layout Template
-- [ ] Create a reusable base layout component/template applied across all pages.
-- [ ] Add a top header displaying the site title **"Koi Club Visits"** (styled with Go Sanke accents and linking back to the home page).
-- [ ] Build a top navigation bar below or alongside the title.
-- [ ] Implement conditional navigation logic for unauthenticated users (default state for now) showing only two links:
+- [x] Create a reusable base layout component/template applied across all pages.
+- [x] Add a top header displaying the site title **"Koi Club Visits"** (styled with Go Sanke accents and linking back to the home page).
+- [x] Build a top navigation bar below or alongside the title.
+- [x] Implement conditional navigation logic for unauthenticated users (default state for now) showing only two links:
   - **Login** (navigates to `/login`)
   - **Register Club** (navigates to `/register`)
 
 ### 2. Main Landing Page (`/`)
-- [ ] Wrap the landing page in the new global layout template.
-- [ ] Design a clean, professional hero section and overview that communicates the site's purpose: connecting koi clubs and members to schedule and visit other clubs' ponds.
-- [ ] Apply the Go Sanke color palette consistently across typography, buttons, cards, and call-to-action elements (e.g., a prominent "Register Your Club" CTA button in Beni Red).
-- [ ] Ensure responsive layout support for both desktop and mobile viewports.
+- [x] Wrap the landing page in the new global layout template.
+- [x] Design a clean, professional hero section and overview that communicates the site's purpose: connecting koi clubs and members to schedule and visit other clubs' ponds.
+- [x] Apply the Go Sanke color palette consistently across typography, buttons, cards, and call-to-action elements (e.g., a prominent "Register Your Club" CTA button in Beni Red).
+- [x] Ensure responsive layout support for both desktop and mobile viewports.
 
 ### 3. Placeholder Authentication Pages
-- [ ] **Login Page (`/login`):**
+- [x] **Login Page (`/login`):**
   - Create the route/page using the global layout template.
   - Leave the main content area blank except for a clear page heading/title: **"Login"**.
-- [ ] **Club Registration Page (`/register`):**
+- [x] **Club Registration Page (`/register`):**
   - Create the route/page using the global layout template.
   - Leave the main content area blank except for a clear page heading/title: **"Register New Club"**.
 

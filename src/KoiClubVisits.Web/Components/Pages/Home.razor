@@ -1,7 +1,56 @@
-﻿@page "/"
+@page "/"
 
-<PageTitle>Home</PageTitle>
+<PageTitle>Koi Club Visits | Bringing UK koi clubs together</PageTitle>
+<HeadContent>
+    <meta name="description" content="Connect with UK koi clubs, organise pond visits and share knowledge with fellow koi keepers." />
+</HeadContent>
 
-<h1>Hello, world!</h1>
+<section class="container hero">
+    <div>
+        <h1>Bringing UK koi clubs <em>together.</em></h1>
+        <p>Discover beautiful ponds, meet fellow koi enthusiasts and organise memorable visits between clubs across the UK.</p>
+        <a class="button" href="/register">Register Your Club <span aria-hidden="true">→</span></a>
+    </div>
+    <img src="@Assets["images/go-sanke.jpg"]" width="1536" height="1024"
+         alt="Three red, white and black Go Sanke koi swimming in a pond" />
+</section>
 
-Welcome to your new app.
+<section class="overview">
+    <div class="container">
+        <h2>A shared passion for koi</h2>
+        <div class="cards">
+            <article>
+                <svg viewBox="0 0 48 36" aria-hidden="true">
+                    <circle cx="24" cy="8" r="5" />
+                    <circle cx="9" cy="13" r="4" />
+                    <circle cx="39" cy="13" r="4" />
+                    <path d="M12 32a12 12 0 0 1 24 0M2 29a8 8 0 0 1 10-8M46 29a8 8 0 0 0-10-8" />
+                </svg>
+                <div>
+                    <h3>Connect with other clubs</h3>
+                    <p>Build friendships with fellow koi keepers and clubs across the United Kingdom.</p>
+                </div>
+            </article>
+            <article>
+                <svg viewBox="0 0 36 36" aria-hidden="true">
+                    <rect x="3" y="6" width="30" height="27" rx="4" />
+                    <path d="M3 14h30M11 2v8M25 2v8M10 20h1m6 0h1m6 0h1M10 26h1m6 0h1m6 0h1" />
+                </svg>
+                <div>
+                    <h3>Organise pond visits</h3>
+                    <p>Bring members together and plan a day of pond visits with a clear itinerary.</p>
+                </div>
+            </article>
+            <article>
+                <svg viewBox="0 0 48 36" aria-hidden="true">
+                    <ellipse cx="24" cy="14" rx="7" ry="3" />
+                    <path d="M12 12C-7 25 55 25 36 12M6 15C-15 34 63 34 42 15" />
+                </svg>
+                <div>
+                    <h3>Discover new ponds</h3>
+                    <p>Explore different ponds, admire beautiful koi and share knowledge with other enthusiasts.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>

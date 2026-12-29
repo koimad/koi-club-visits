@@ -1,0 +1,129 @@
+.hero {
+    display: grid;
+    grid-template-columns: 45fr 55fr;
+    gap: 4%;
+    align-items: center;
+    padding-block: clamp(2rem, 4vw, 4rem);
+}
+
+h1 {
+    font-size: clamp(2.65rem, 5vw, 4.35rem);
+    line-height: 1.03;
+}
+
+em {
+    color: var(--beni);
+}
+
+.hero p {
+    font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+    margin-block: 1.4rem 1.8rem;
+    max-width: 44ch;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+.button {
+    font-size: 1.125rem;
+    padding: .95rem 1.6rem;
+}
+
+.button span {
+    font-size: 1.5em;
+    line-height: 1;
+}
+
+.overview {
+    background: var(--paper);
+    padding-block: 2.5rem 3rem;
+}
+
+h2 {
+    text-align: center;
+    font-size: clamp(1.85rem, 3.5vw, 3rem);
+}
+
+h2::after {
+    content: "";
+    display: block;
+    margin: 1rem auto 1.75rem;
+    width: 6rem;
+    height: .25rem;
+    background: var(--vermilion);
+    border-radius: 1rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+article {
+    background: var(--white);
+    border: 1px solid var(--stone);
+    border-radius: .8rem;
+    padding: clamp(1rem, 2vw, 1.75rem);
+}
+
+svg {
+    height: 3rem;
+    fill: none;
+    stroke: var(--beni);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    margin-bottom: .5rem;
+}
+
+h3 {
+    font-size: clamp(1.3rem, 2vw, 1.7rem);
+}
+
+article p {
+    margin: .5rem 0 0;
+    font-size: 1.05rem;
+}
+
+@media (max-width: 52rem) {
+    .hero, .cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    h1 {
+        font-size: clamp(2.3rem, 10vw, 3.6rem);
+        max-width: 15ch;
+    }
+
+    .hero p {
+        margin-block: 1rem 1.25rem;
+    }
+
+    .overview {
+        padding-block: 2rem;
+    }
+
+    .cards {
+        gap: .875rem;
+    }
+
+    article {
+        display: grid;
+        grid-template-columns: 2.75rem 1fr;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    svg {
+        height: 2rem;
+        margin: auto;
+    }
+
+    article p {
+        font-size: 1rem;
+    }
+}

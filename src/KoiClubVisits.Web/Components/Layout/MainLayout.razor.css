@@ -18,3 +18,12 @@
         right: 0.75rem;
         top: 0.5rem;
     }
+main {
+    flex: 1;
+}
+
+footer {
+    padding-block: 1.4rem;
+    font-size: .9rem;
+    border-top: 1px solid var(--stone);
+}

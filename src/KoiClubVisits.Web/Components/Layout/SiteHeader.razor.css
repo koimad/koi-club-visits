@@ -1,0 +1,54 @@
+header {
+    border-bottom: 1px solid var(--stone);
+}
+
+.bar, .brand, nav {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.bar {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-block: .8rem;
+}
+
+.brand {
+    font: bold clamp(1.2rem, 3vw, 2rem) var(--serif);
+    letter-spacing: -.04em;
+}
+
+.brand img {
+    width: clamp(2rem, 6vw, 3.75rem);
+    height: auto;
+}
+
+nav {
+    gap: clamp(.85rem, 3vw, 2rem);
+    font-weight: bold;
+}
+
+nav a:first-child {
+    padding-block: .85rem;
+}
+
+@media (max-width: 36rem) {
+    nav {
+        font-size: .875rem;
+    }
+
+    .button {
+        padding: .75rem;
+    }
+
+    .bar {
+        padding-block: .6rem;
+    }
+}
+
+@media (max-width: 23rem) {
+    .bar {
+        justify-content: center;
+    }
+}
