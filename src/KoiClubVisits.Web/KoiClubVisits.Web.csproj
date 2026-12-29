@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\KoiClubVisits.Application\KoiClubVisits.Application.csproj" />
+    <ProjectReference Include="..\KoiClubVisits.Infrastructure\KoiClubVisits.Infrastructure.csproj" />
+    <ProjectReference Include="..\KoiClubVisits.Web.Client\KoiClubVisits.Web.Client.csproj" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" />
+  </ItemGroup>
+
+  <PropertyGroup>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,7 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\KoiClubVisits.Domain\KoiClubVisits.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

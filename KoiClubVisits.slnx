@@ -1,0 +1,17 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/KoiClubVisits.Application/KoiClubVisits.Application.csproj" />
+    <Project Path="src/KoiClubVisits.Domain/KoiClubVisits.Domain.csproj" />
+    <Project Path="src/KoiClubVisits.Infrastructure/KoiClubVisits.Infrastructure.csproj" />
+    <Project Path="src/KoiClubVisits.Web.Client/KoiClubVisits.Web.Client.csproj" />
+    <Project Path="src/KoiClubVisits.Web/KoiClubVisits.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KoiClubVisits.Tests/KoiClubVisits.Tests.csproj" />
+  </Folder>
+</Solution>

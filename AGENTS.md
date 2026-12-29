@@ -1,10 +1,48 @@
-# Koi Club Visits — Agent Guide
+# Koi Club Visits -Agent Instructions
 
-## Product
+## Project Overview
 
 Build a website for koi clubs in the United Kingdom to arrange visits to other clubs. A host club can plan a visit day and create an itinerary that helps visitors coordinate transport between members' ponds. Members can maintain profiles for their ponds and koi, including the address and postcode needed for visit planning.
 
 Detailed requirements will arrive in a user stories document. Treat accepted user stories as the source of truth for product behavior. Do not invent workflows or business rules where the stories are silent; keep implementation choices small and record assumptions when they affect behavior.
+
+## Target Framework & Language
+
+- **Framework**: .NET 10.0 (`net10.0`)
+- **Language Version**: Latest C# features enabled
+- **Nullable Reference Types**: Enabled project-wide
+- **Implicit Usings**: Enabled
+- **Treat Warnings as Errors**: Enabled globally
+
+## Project Structure
+
+```
+├── src/                        # Source code projects
+├── tests/                      # Test projects
+├── Directory.Build.props       # Shared properties for all projects
+├── Directory.Packages.props    # Central Package Management (CPM) configuration
+└── KoiClubVisits.slnx          # Solution file (XML format)
+```
+
+## Build Configuration
+
+### Central Package Management
+
+- Uses **MSBuild Central Package Management** (`ManagePackageVersionsCentrally=true`)
+- All package versions are managed in [Directory.Packages.props](Directory.Packages.props)
+- Individual projects reference packages WITHOUT version numbers in their `.csproj` files
+- When adding a new package: Add `<PackageVersion Include="PackageName" Version="x.y.z" />` to [Directory.Packages.props](Directory.Packages.props)
+
+### Compiler Settings
+
+- **Treat Warnings As Errors**: Enabled (`TreatWarningsAsErrors=true`)
+- **XML Documentation**: Warning 1591 (missing XML comments) is suppressed via `NoWarn`
+- All projects automatically inherit settings from [Directory.Build.props](Directory.Build.props)
+
+## Code Style Conventions
+
+Coding Style is controlled be the .editorconfig file.
+
 
 ## Technology and architecture
 
