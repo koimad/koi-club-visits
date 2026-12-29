@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" data-theme="@theme.Id">
 
 <head>
     <meta charset="utf-8" />
@@ -14,9 +14,24 @@
 </head>
 
 <body>
-    <Routes />
+    <CascadingValue Value="theme" IsFixed="true">
+        <Routes />
+    </CascadingValue>
     <ReconnectModal />
     <script src="@Assets["_framework/blazor.web.js"]"></script>
 </body>
 
 </html>
+
+@code {
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = default!;
+
+    private SiteTheme theme = SiteTheme.Default;
+
+    protected override void OnInitialized()
+    {
+        theme = SiteTheme.Read(Context.Request);
+        Context.Response.Headers.CacheControl = "private, no-store";
+    }
+}

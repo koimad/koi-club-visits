@@ -11,8 +11,8 @@
         <p>Discover beautiful ponds, meet fellow koi enthusiasts and organise memorable visits between clubs across the UK.</p>
         <a class="button" href="/register">Register Your Club <span aria-hidden="true">→</span></a>
     </div>
-    <img src="@Assets["images/go-sanke.jpg"]" width="1536" height="1024"
-         alt="Three red, white and black Go Sanke koi swimming in a pond" />
+    <img src="@Assets[$"images/{Theme.Id}.jpg"]" width="1536" height="1024"
+         alt="@Theme.ImageDescription" />
 </section>
 
 <section class="overview">
@@ -54,3 +54,8 @@
         </div>
     </div>
 </section>
+
+@code {
+    [CascadingParameter]
+    private SiteTheme Theme { get; set; } = SiteTheme.Default;
+}

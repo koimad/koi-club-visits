@@ -1,3 +1,4 @@
+using KoiClubVisits.Web;
 using KoiClubVisits.Web.Components;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -25,6 +26,7 @@ app.UseHttpsRedirection();
 
 app.UseAntiforgery();
 
+app.MapPost("/theme", SiteTheme.Save);
 app.MapStaticAssets();
 app.MapRazorComponents<App>()
     .AddInteractiveServerRenderMode()
@@ -32,3 +34,5 @@ app.MapRazorComponents<App>()
     .AddAdditionalAssemblies(typeof(KoiClubVisits.Web.Client._Imports).Assembly);
 
 app.Run();
+
+public partial class Program;

@@ -1,10 +1,11 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <IsPackable>false</IsPackable>
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
     <PackageReference Include="coverlet.collector" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" />
     <PackageReference Include="xunit" />
@@ -16,6 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\src\KoiClubVisits.Web\KoiClubVisits.Web.csproj" />
     <ProjectReference Include="..\..\src\KoiClubVisits.Domain\KoiClubVisits.Domain.csproj" />
     <ProjectReference Include="..\..\src\KoiClubVisits.Application\KoiClubVisits.Application.csproj" />
   </ItemGroup>

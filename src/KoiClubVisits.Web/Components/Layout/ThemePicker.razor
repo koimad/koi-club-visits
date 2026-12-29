@@ -1,0 +1,46 @@
+@inject NavigationManager Navigation
+
+<button type="button" class="picker" popovertarget="appearance">
+    <span class="swatch" aria-hidden="true"></span>
+    Theme <strong>@Theme.Name</strong>
+    <span aria-hidden="true">⌄</span>
+</button>
+<div id="appearance" popover="auto" role="dialog" aria-labelledby="appearance-title">
+    <div class="top">
+        <h2 id="appearance-title">Choose a koi theme</h2>
+        <button type="button" popovertarget="appearance" popovertargetaction="hide" aria-label="Close">×</button>
+    </div>
+    <p>Applying a theme saves it in a cookie on this browser for @SiteTheme.LifetimeDays days.
+        Choose Go Sanke to use the default without saving. <a href="/cookies">Cookie details</a></p>
+    <form method="post" action="/theme">
+        <AntiforgeryToken />
+        <input type="hidden" name="returnUrl" value="@ReturnUrl" />
+        <fieldset aria-label="Koi varieties">
+            @foreach (var choice in SiteTheme.Choices)
+            {
+                <label>
+                    <input type="radio" name="theme" value="@choice.Id" checked="@(choice == Theme)" />
+                    <img loading="lazy" src="@Assets[$"images/{choice.Id}-thumb.jpg"]" width="60" height="40" alt="" />
+                    @choice.Name
+                    <span class="swatch" data-theme="@choice.Id" aria-hidden="true"></span>
+                </label>
+            }
+        </fieldset>
+        <div class="actions">
+            <button type="submit" form="reset-theme">Forget my theme</button>
+            <button class="button" type="submit">Apply theme</button>
+        </div>
+    </form>
+    <form id="reset-theme" method="post" action="/theme">
+        <AntiforgeryToken />
+        <input type="hidden" name="returnUrl" value="@ReturnUrl" />
+        <input type="hidden" name="theme" value="@SiteTheme.Default.Id" />
+    </form>
+</div>
+
+@code {
+    [CascadingParameter]
+    private SiteTheme Theme { get; set; } = SiteTheme.Default;
+
+    private string ReturnUrl => new Uri(Navigation.Uri).PathAndQuery;
+}

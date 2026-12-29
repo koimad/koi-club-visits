@@ -27,3 +27,12 @@ footer {
     font-size: .9rem;
     border-top: 1px solid var(--stone);
 }
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer a {
+    text-decoration: underline;
+}

@@ -1,0 +1,14 @@
+.notice {
+    max-width: 46rem;
+    padding-bottom: 3rem;
+    overflow-wrap: anywhere;
+    font-size: 1.1rem;
+}
+
+.notice h1 {
+    padding-bottom: 0;
+}
+
+.notice h2 {
+    margin-top: 2rem;
+}
