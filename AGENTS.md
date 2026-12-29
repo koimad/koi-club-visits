@@ -8,7 +8,7 @@ Detailed requirements will arrive in a user stories document. Treat accepted use
 
 ## Technology and architecture
 
-- Use C# and Blazor on ASP.NET Core. Keep the hosting/rendering model consistent with the solution once selected; do not introduce a second Blazor model without a requirement.
+- Use C# and Blazor on ASP.NET Core. Support both Interactive Server and Interactive WebAssembly render modes. Design shared UI components to work in either mode; keep server-only services and operations behind server-side application/API boundaries, and do not assume a component always runs on the server.
 - Use .NET Aspire for local orchestration and service defaults where appropriate. Keep application logic independent of Aspire so it can also run in its intended deployment environment.
 - Keep all solution and application code under `src/`. Put automated tests under `src/` as well, unless the repository later establishes a different convention.
 - Use Clean Architecture boundaries. The domain owns business concepts and invariants; application code owns use cases; infrastructure implements persistence and external integrations; the web project is an entry point and UI. Keep dependencies pointing inward.
