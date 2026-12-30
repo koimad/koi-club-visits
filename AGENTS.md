@@ -41,7 +41,7 @@ Detailed requirements will arrive in a user stories document. Treat accepted use
 
 ## Code Style Conventions
 
-Coding Style is controlled be the .editorconfig file.
+Follow `.editorconfig` for coding style. Use Windows line endings (CRLF) when creating or editing text files in the working tree. Keep LF for shell scripts (`*.sh`) as specified in `.editorconfig`.
 
 
 ## Technology and architecture
